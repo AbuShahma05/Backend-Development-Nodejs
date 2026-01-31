@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <h1>This is the home page</h1>
+    <%# Ye if ka code hai  %>
+    <% let num = Math.floor(Math.random() * 6) + 1 %>
+    <% if (num === 6) {%>
+        <h3>The random number is:- <%= num %></h3>
+        <h3>wow! nice <%= num %></h3>
+    <%}
+     else if(num ===1) {%>
+        <h3>The random number is:- <%= num %></h3>
+        <h3>Not Good yrr kya kar rhe ho bhai!</h3>
+    <%  }
+    else{%>
+        <h3>The random number is:- <%= num %></h3>
+        <h4>You have to work hard for this</h4>
+          
+    <%}%>
+</body>
+</html>

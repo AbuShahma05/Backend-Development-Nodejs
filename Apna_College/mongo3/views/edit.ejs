@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>edit your post</h2>
+    <p>from : <%= chat.from %></p>
+    <form method="post" action="/chats/<%= chat.id %>?_method=PATCH">
+        <P>TO : <%= chat.to %></P>
+        <P>msg: <%= chat.msg %></P>
+    </form>
+</body>
+</html>

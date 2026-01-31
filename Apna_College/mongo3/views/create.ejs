@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chats</title>
+</head>
+<body>
+    <h1>Hello Everyone</h1>
+    <h3><a href="/chats/new">Create new chat</a></h3>
+    <form method="get">
+        <% chats.forEach(chat => { %>
+            <div>
+                <p>From: <%= chat.from %></p>
+                <p>To: <%= chat.to %></p>
+                <p>Message: <%= chat.msg %></p>
+            </div>
+            <h3><a href="/chats/<%= chat.id  %>">See here</a></h3>
+            <h3><a href="/chats/<%= chat.id %>/edit">Edit</a></h3>
+            <hr>
+        <% }); %>
+    </form>
+    
+</body>
+</html>
